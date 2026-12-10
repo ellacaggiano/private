@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<rect width="400" height="400" fill="#ece2d4"/>
+<rect x="110" y="110" width="180" height="200" rx="10" fill="#a47148"/>
+<rect x="120" y="120" width="12" height="180" rx="6" fill="#5b3a29" opacity=".6"/><rect x="140" y="120" width="12" height="180" rx="6" fill="#5b3a29" opacity=".6"/><rect x="160" y="120" width="12" height="180" rx="6" fill="#5b3a29" opacity=".6"/><rect x="180" y="120" width="12" height="180" rx="6" fill="#5b3a29" opacity=".6"/><rect x="200" y="120" width="12" height="180" rx="6" fill="#5b3a29" opacity=".6"/><rect x="220" y="120" width="12" height="180" rx="6" fill="#5b3a29" opacity=".6"/><rect x="240" y="120" width="12" height="180" rx="6" fill="#5b3a29" opacity=".6"/><rect x="260" y="120" width="12" height="180" rx="6" fill="#5b3a29" opacity=".6"/>
+<rect x="100" y="95" width="200" height="22" rx="6" fill="#5b3a29"/>
+<text x="20" y="34" font-family="Georgia" font-size="16" fill="#00000066">slat headboard</text>
+</svg>

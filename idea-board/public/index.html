@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Idea Board</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="sky" aria-hidden="true">
+    <svg width="0" height="0" style="position:absolute">
+      <defs>
+        <linearGradient id="sharkGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#5f8fb0"/><stop offset=".55" stop-color="#8fb9d3"/><stop offset=".56" stop-color="#eaf6fb"/><stop offset="1" stop-color="#ffffff"/>
+        </linearGradient>
+        <linearGradient id="fishA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff7b2e"/></linearGradient>
+        <linearGradient id="fishB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ef0ff"/><stop offset="1" stop-color="#1aa3e0"/></linearGradient>
+        <linearGradient id="fishC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8ff7a"/><stop offset="1" stop-color="#5fd35a"/></linearGradient>
+        <symbol id="shark" viewBox="0 0 220 90">
+          <path d="M6 30 L30 46 L8 70 L22 70 L44 52 Q80 64 130 60 L138 76 L150 60 Q190 56 216 46 Q196 34 160 30 L150 6 L134 28 Q80 24 44 40 Z" fill="url(#sharkGrad)" stroke="#ffffff" stroke-opacity=".7" stroke-width="1.5"/>
+          <path d="M96 50 L104 68 L114 54 Z" fill="#6f9cbc"/>
+          <circle cx="190" cy="42" r="3" fill="#123047"/><circle cx="191" cy="41" r="1" fill="#fff"/>
+          <path d="M168 40 q-3 8 0 14 M162 40 q-3 8 0 14 M156 41 q-3 7 0 13" stroke="#5a86a6" stroke-width="1.6" fill="none"/>
+          <path d="M60 38 Q120 22 200 40" stroke="#fff" stroke-opacity=".8" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="fish" viewBox="0 0 60 34">
+          <path d="M2 4 L16 17 L2 30 Z"/><ellipse cx="34" cy="17" rx="22" ry="13"/>
+          <ellipse cx="34" cy="11" rx="14" ry="4" fill="#fff" opacity=".55"/>
+          <circle cx="47" cy="14" r="2.4" fill="#0b2a3a"/>
+        </symbol>
+      </defs>
+    </svg>
+    <div class="sun"></div>
+    <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
+    <svg class="shark s1"><use href="#shark"/></svg>
+    <svg class="shark s2"><use href="#shark"/></svg>
+    <svg class="shark s3"><use href="#shark"/></svg>
+    <div class="school sc1"><svg style="fill:url(#fishA)"><use href="#fish"/></svg><svg style="fill:url(#fishA)"><use href="#fish"/></svg><svg style="fill:url(#fishA)"><use href="#fish"/></svg></div>
+    <div class="school sc2"><svg style="fill:url(#fishB)"><use href="#fish"/></svg><svg style="fill:url(#fishB)"><use href="#fish"/></svg><svg style="fill:url(#fishB)"><use href="#fish"/></svg><svg style="fill:url(#fishB)"><use href="#fish"/></svg></div>
+    <div class="school sc3"><svg style="fill:url(#fishC)"><use href="#fish"/></svg><svg style="fill:url(#fishC)"><use href="#fish"/></svg></div>
+    <div class="grass"></div>
+    <div id="bubbles"></div>
+  </div>
+  <aside class="sidebar">
+    <div class="brand">Idea Board</div>
+    <nav>
+      <button class="nav-item" data-view="all">All saved ideas</button>
+      <button class="nav-item" data-view="inventory">Materials inventory</button>
+    </nav>
+    <section>
+      <div class="nav-head"><span>Rooms</span><button class="add" data-add="room" title="Add a room">+</button></div>
+      <div id="rooms"></div>
+    </section>
+    <section>
+      <div class="nav-head"><span>DIY projects</span><button class="add" data-add="project" title="Add a DIY project">+</button></div>
+      <div id="projects"></div>
+    </section>
+    <p class="hint">Drop images or links anywhere to pin them. Paste works too.</p>
+  </aside>
+
+  <main id="main"></main>
+
+  <div id="drop-overlay"><div>Drop to pin it here</div></div>
+  <div id="popover" class="popover" hidden></div>
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

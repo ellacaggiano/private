@@ -1,0 +1,213 @@
+{
+  "spaces": [
+    {
+      "id": "living",
+      "kind": "room",
+      "name": "Living room",
+      "notes": "Rental friendly. Warm, cozy, not too busy.",
+      "materials": []
+    },
+    {
+      "id": "kitchen",
+      "kind": "room",
+      "name": "Kitchen",
+      "notes": "",
+      "materials": []
+    },
+    {
+      "id": "entry",
+      "kind": "room",
+      "name": "Entryway",
+      "notes": "",
+      "materials": []
+    },
+    {
+      "id": "lake",
+      "kind": "room",
+      "name": "Lake house bedroom",
+      "notes": "Airbnb guest room. Calm, wood, easy to clean.",
+      "materials": []
+    },
+    {
+      "id": "fluted",
+      "kind": "project",
+      "name": "Fluted nightstand",
+      "notes": "Budget about $60.",
+      "materials": [
+        {
+          "name": "IKEA Rast nightstand",
+          "qty": 1
+        },
+        {
+          "name": "half-round dowels",
+          "qty": 20
+        },
+        {
+          "name": "wood glue",
+          "qty": 1
+        },
+        {
+          "name": "wood stain",
+          "qty": 1
+        },
+        {
+          "name": "sandpaper",
+          "qty": ""
+        }
+      ]
+    },
+    {
+      "id": "scallop",
+      "kind": "project",
+      "name": "Scalloped mirror",
+      "notes": "",
+      "materials": [
+        {
+          "name": "round mirror",
+          "qty": 1
+        },
+        {
+          "name": "foam board",
+          "qty": 2
+        },
+        {
+          "name": "hot glue",
+          "qty": ""
+        },
+        {
+          "name": "acrylic paint",
+          "qty": 1
+        }
+      ]
+    }
+  ],
+  "items": [],
+  "assignments": {
+    "note:all-white-minimal-bedroom.md": [
+      "lake"
+    ],
+    "note:wood-slat-headboard.md": [
+      "lake"
+    ]
+  },
+  "decisions": {
+    "note:warm-oak-living-room.md": {
+      "verdict": "keep",
+      "reason": "warm wood",
+      "spaceId": "living",
+      "at": "2026-11-20T10:00:00Z"
+    },
+    "note:boho-reading-nook.md": {
+      "verdict": "keep",
+      "reason": "cozy light",
+      "spaceId": "living",
+      "at": "2026-11-20T10:01:00Z"
+    },
+    "note:black-modern-bathroom.md": {
+      "verdict": "toss",
+      "reason": "too dark",
+      "spaceId": "",
+      "at": "2026-11-20T10:02:00Z"
+    },
+    "note:all-white-minimal-bedroom.md": {
+      "verdict": "toss",
+      "reason": "too cold",
+      "spaceId": "lake",
+      "at": "2026-11-20T10:03:00Z"
+    },
+    "note:wood-slat-headboard.md": {
+      "verdict": "keep",
+      "reason": "warm wood",
+      "spaceId": "lake",
+      "at": "2026-11-20T10:04:00Z"
+    }
+  },
+  "mockups": [],
+  "inventory": [
+    {
+      "id": "inv1",
+      "name": "Wood glue",
+      "qty": 1,
+      "unit": "bottle",
+      "location": "Garage shelf",
+      "tags": [
+        "adhesive"
+      ],
+      "image": "",
+      "note": ""
+    },
+    {
+      "id": "inv2",
+      "name": "Sandpaper",
+      "qty": 12,
+      "unit": "sheets",
+      "location": "Garage drawer",
+      "tags": [
+        "sanding"
+      ],
+      "image": "",
+      "note": "120 and 220 grit"
+    },
+    {
+      "id": "inv3",
+      "name": "Chalk paint",
+      "qty": 2,
+      "unit": "quarts",
+      "location": "Closet",
+      "tags": [
+        "paint",
+        "sage"
+      ],
+      "image": "",
+      "note": ""
+    },
+    {
+      "id": "inv4",
+      "name": "Hot glue",
+      "qty": 30,
+      "unit": "sticks",
+      "location": "Craft bin",
+      "tags": [
+        "adhesive"
+      ],
+      "image": "",
+      "note": ""
+    },
+    {
+      "id": "inv5",
+      "name": "Painters tape",
+      "qty": 0,
+      "unit": "rolls",
+      "location": "Garage shelf",
+      "tags": [
+        "paint"
+      ],
+      "image": "",
+      "note": "ran out"
+    },
+    {
+      "id": "inv6",
+      "name": "Cardboard",
+      "qty": "",
+      "unit": "",
+      "location": "Recycling",
+      "tags": [
+        "scrap"
+      ],
+      "image": "",
+      "note": ""
+    },
+    {
+      "id": "inv7",
+      "name": "Acrylic paint",
+      "qty": 6,
+      "unit": "tubes",
+      "location": "Craft bin",
+      "tags": [
+        "paint"
+      ],
+      "image": "",
+      "note": ""
+    }
+  ]
+}
