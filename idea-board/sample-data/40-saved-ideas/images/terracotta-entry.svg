@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<rect width="400" height="100%" fill="#e7c3ad"/>
+<rect y="210" width="400" height="110" fill="#a9785c"/>
+<rect x="250" y="40" width="90" height="110" rx="4" fill="#ffffff" opacity=".55"/>
+<line x1="295" y1="40" x2="295" y2="150" stroke="#e7c3ad" stroke-width="4"/>
+<rect x="60" y="150" width="170" height="70" rx="14" fill="#c56a4a"/>
+<rect x="70" y="128" width="150" height="34" rx="12" fill="#c56a4a" opacity=".8"/>
+<circle cx="330" cy="205" r="22" fill="#a9785c" stroke="#c56a4a" stroke-width="3"/>
+<path d="M330 183 q-18 -40 6 -70 q10 30 -6 70" fill="#6f8a5e"/>
+<text x="20" y="34" font-family="Georgia" font-size="16" fill="#00000066">terracotta entry</text>
+</svg>
